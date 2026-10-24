@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+supabase
+transformers
+torch
+librosa
+soundfile
+numpy
