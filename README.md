@@ -59,3 +59,11 @@ On a physical phone on the same Wi-Fi, use the computer's LAN IPv4 address, for 
 - This backend implements Option B: analysis occurs before upload to permanent storage. If inference fails, that audio is not retained.
 - The model is trained on CREMA-D English acted-speech data. Validate it for your language and use case; predictions are uncertain estimates, not ground truth.
 - The endpoint accepts valid WAV data. Rename conversion is not enough if your recorder creates M4A/AAC; configure WAV output or add proper decoding.
+
+
+
+## Related Repository
+
+The Flutter mobile application for this project is available here:
+
+[ VibeVoice Flutter App ](https://github.com/thanveer0007/vibevoice-flutter)
